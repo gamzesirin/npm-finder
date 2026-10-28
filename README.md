@@ -2,7 +2,7 @@
 
 Npm Finder, NPM paketleri hakkında detaylı bilgi edinmenizi sağlayan modern bir web uygulamasıdır. Paketlerin popülerlik metrikleri, bağımlılıkları, indirme istatistikleri ve benzer alternatifleri hakkında kapsamlı bilgiler sunar.
 
-🌐 [Canlı Site](https://npmfinder.com) | 🔗 [GitHub](https://github.com/gamzesirin/npm-finder)
+🌐 [Canlı Site](https://npmfinder.gamzesirin.com.tr) | 🔗 [GitHub](https://github.com/gamzesirin/npm-finder)
 
 ## 🚀 Özellikler
 
